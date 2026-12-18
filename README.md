@@ -87,6 +87,10 @@ To view the source code on Windows:
 
 **Greg Roy Bean**
 
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE.md file for details.
+
 ---
 
 **Can you turn out all the lights?**
